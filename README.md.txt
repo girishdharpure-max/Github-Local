@@ -1,2 +1,1 @@
-# My First GitHub Repository
-git status
+# GitHub Local Repository
